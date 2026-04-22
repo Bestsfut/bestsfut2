@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BestsFut World Cup 2026. Tienda online para vender camisetas de todas las selecciones clasificadas al Mundial 2026.">
+  <title>BestsFut | World Cup 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800&family=Bebas+Neue&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="brand-box">
+        <span class="brand-mark">BF</span>
+        <div>
+          <p class="eyebrow">BestsFut Store</p>
+          <h1>World Cup 2026</h1>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <button class="ghost-btn" id="cartToggle" type="button">Ver carrito <span id="cartCount">0</span></button>
+        <a class="primary-btn" href="#checkout">Finalizar pedido</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-panel">
+        <div class="hero-copy">
+          <p class="eyebrow">Coleccion unica</p>
+          <h2>Las 48 selecciones clasificadas al Mundial 2026 en una sola tienda.</h2>
+          <p>
+            Compra camisetas de todas las selecciones del Mundial 2026 con una experiencia mas completa:
+            carrito persistente, ficha de producto, tallas, personalizacion y confirmacion por WhatsApp.
+          </p>
+          <div class="hero-stats">
+            <div><strong>48</strong><span>selecciones</span></div>
+            <div><strong>26,95 EUR</strong><span>precio final</span></div>
+            <div><strong>S / M / L</strong><span>tallas disponibles</span></div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <p class="eyebrow">Compra directa</p>
+          <h3>Todas las camisetas a 26,95 EUR</h3>
+          <p>Catalogo completo del Mundial 2026 con compra rapida, personalizacion y confirmacion por WhatsApp.</p>
+          <a class="secondary-btn" href="#productsSection">Ver catalogo</a>
+        </aside>
+      </section>
+
+      <section class="products-section" id="productsSection">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catalogo oficial</p>
+            <h2>World Cup 2026</h2>
+          </div>
+          <p class="results-copy" id="resultsCopy">48 camisetas disponibles</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-chips">
+            <button class="filter-chip active" data-filter="all" type="button">Todas</button>
+            <button class="filter-chip" data-filter="UEFA" type="button">UEFA</button>
+            <button class="filter-chip" data-filter="CONMEBOL" type="button">CONMEBOL</button>
+            <button class="filter-chip" data-filter="AFC" type="button">AFC</button>
+            <button class="filter-chip" data-filter="CAF" type="button">CAF</button>
+            <button class="filter-chip" data-filter="CONCACAF" type="button">CONCACAF</button>
+            <button class="filter-chip" data-filter="OFC" type="button">OFC</button>
+            <button class="filter-chip" data-filter="debutante" type="button">Debutantes</button>
+          </div>
+
+          <label class="search-box" for="searchInput">
+            <span>Buscar</span>
+            <input id="searchInput" type="search" placeholder="Ej. Argentina, Japon, Senegal">
+          </label>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+      </section>
+
+      <section class="checkout-layout">
+        <aside class="cart-panel" id="cartPanel">
+          <div class="section-heading small">
+            <div>
+              <p class="eyebrow">Tu carrito</p>
+              <h2>Pedido actual</h2>
+            </div>
+            <button class="ghost-btn compact" id="clearCartButton" type="button">Vaciar</button>
+          </div>
+
+          <div class="cart-items" id="cartItems">
+            <p class="empty-state">Todavia no has anadido camisetas al carrito.</p>
+          </div>
+
+          <div class="cart-summary">
+            <div class="summary-row">
+              <span>Subtotal</span>
+              <strong id="cartSubtotal">0,00 EUR</strong>
+            </div>
+            <a class="primary-btn full-width" href="#checkout">Ir al formulario</a>
+          </div>
+        </aside>
+
+        <section class="checkout-panel" id="checkout">
+          <div class="section-heading small">
+            <div>
+              <p class="eyebrow">Formulario de pedido</p>
+              <h2>Completa tus datos</h2>
+            </div>
+          </div>
+
+          <form id="checkoutForm" novalidate>
+            <div class="form-grid">
+              <label>
+                <span>Nombre</span>
+                <input type="text" id="customerName" name="customerName" required>
+              </label>
+
+              <label>
+                <span>Telefono</span>
+                <input type="tel" id="customerPhone" name="customerPhone" required>
+              </label>
+
+              <label class="full-span">
+                <span>Direccion</span>
+                <input type="text" id="customerAddress" name="customerAddress" required>
+              </label>
+
+              <label>
+                <span>Email</span>
+                <input type="email" id="customerEmail" name="customerEmail" required>
+              </label>
+
+              <label>
+                <span>Notas del pedido</span>
+                <input type="text" id="customerNotes" name="customerNotes" placeholder="Opcional">
+              </label>
+            </div>
+
+            <div class="form-status" id="formStatus"></div>
+
+            <div class="checkout-actions">
+              <button class="primary-btn" type="submit">Enviar pedido</button>
+              <a class="secondary-btn" id="whatsAppConfirm" href="#" target="_blank" rel="noreferrer">Confirmar por WhatsApp</a>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <section class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card">
+      <button class="close-btn" id="closeProductModal" type="button">x</button>
+      <div class="product-gallery">
+        <div class="product-main-photo" id="productMainPhoto">
+          <span class="product-main-label" id="productMainLabel"></span>
+        </div>
+        <div class="product-thumbs" id="productThumbs"></div>
+      </div>
+
+      <div class="product-modal-copy">
+        <p class="eyebrow" id="productModalMeta"></p>
+        <h2 id="productModalTitle"></h2>
+        <div class="price-row-modal">
+          <strong id="productModalPrice">26,95 EUR</strong>
+        </div>
+        <div class="product-description-box" id="productDescriptionBox"></div>
+
+        <div class="selector-block">
+          <p class="selector-title">Talla</p>
+          <div class="size-selector" id="sizeSelector"></div>
+        </div>
+
+        <div class="selector-block">
+          <p class="selector-title">Personalizacion</p>
+          <div class="personalization-grid">
+            <label>
+              <span>Nombre</span>
+              <input type="text" id="customName" maxlength="16" placeholder="Ej. RONALDO">
+            </label>
+            <label>
+              <span>Numero</span>
+              <input type="number" id="customNumber" min="0" max="99" placeholder="7">
+            </label>
+          </div>
+        </div>
+
+        <div class="product-modal-actions">
+          <button class="primary-btn add-from-modal" id="productModalAdd" type="button">Añadir al carrito</button>
+          <button class="secondary-btn" id="productModalCloseSecondary" type="button">Seguir viendo</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order-modal" id="orderModal" aria-hidden="true">
+    <div class="order-modal-card">
+      <button class="close-btn" id="closeOrderModal" type="button">x</button>
+      <p class="eyebrow">Pedido registrado</p>
+      <h2>Resumen del pedido</h2>
+      <div id="orderSummaryContent"></div>
+      <div class="modal-actions">
+        <a class="primary-btn" id="summaryWhatsApp" href="#" target="_blank" rel="noreferrer">Enviar por WhatsApp</a>
+        <a class="secondary-btn" id="summaryEmail" href="#">Preparar email</a>
+      </div>
+    </div>
+  </section>
+
+  <a class="floating-whatsapp" id="floatingWhatsApp" href="#" target="_blank" rel="noreferrer">WhatsApp</a>
+
+  <template id="productTemplate">
+    <article class="product-card">
+      <div class="product-image">
+        <div class="shirt-shape"></div>
+        <span class="product-badge">World Cup 2026</span>
+      </div>
+      <div class="product-content">
+        <p class="product-meta"></p>
+        <h3 class="product-title"></h3>
+        <div class="price-stack">
+          <strong class="product-price">26,95 EUR</strong>
+        </div>
+        <div class="card-actions">
+          <button class="secondary-btn full-width view-product" type="button">Ver producto</button>
+          <button class="primary-btn full-width add-to-cart" type="button">Añadir al carrito</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
